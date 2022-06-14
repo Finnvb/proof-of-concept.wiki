@@ -1,8 +1,12 @@
-Welkom bij de wiki van score! 📖
+## Welkom bij de wiki van score! 📖
 
 * [📄 Debriefing](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%93%84-Debriefing)
 * [🔄 Development Life Cycle]()
 * [💯 Performance rapport]()
 * [✔️ A11Y checklist]()
 
+## Navigeer naar:
+* [💻 Code](https://github.com/Finnvb/proof-of-concept)
+* [❗ Issues](https://github.com/Finnvb/proof-of-concept/issues)
+*[📜 Projects](https://github.com/Finnvb/proof-of-concept/projects/1)
 
