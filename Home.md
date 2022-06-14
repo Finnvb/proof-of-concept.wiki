@@ -8,5 +8,5 @@
 ## Navigeer naar:
 * [💻 Code](https://github.com/Finnvb/proof-of-concept)
 * [❗ Issues](https://github.com/Finnvb/proof-of-concept/issues)
-*[📜 Projects](https://github.com/Finnvb/proof-of-concept/projects/1)
+* [📜 Projects](https://github.com/Finnvb/proof-of-concept/projects/1)
 
