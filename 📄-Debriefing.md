@@ -1,9 +1,9 @@
 ## ℹ️ Algemene informatie
 
-Uitvoerende: Finn van Bekkum
-Datum: 14 juni 2022
-Project: Score
-Opdrachtgever: Koop Reynders
+- Uitvoerende: Finn van Bekkum
+- Datum: 14 juni 2022
+- Project: Score
+- Opdrachtgever: Koop Reynders
 
 ## 📧 Contactgegevens
 Koop Reynders - k.g.reynders@hva.nl
