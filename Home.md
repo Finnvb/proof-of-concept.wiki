@@ -1,7 +1,7 @@
 ## Welkom bij de wiki van score! 📖
 
 * [📄 Debriefing](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%93%84-Debriefing)
-* [🔄 Development Life Cycle]()
+* [🔄 Development Life Cycle](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%94%84-Development-Life-Cycle)
 * [💯 Performance rapport]()
 * [✔️ A11Y checklist]()
 
