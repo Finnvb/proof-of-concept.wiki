@@ -29,4 +29,6 @@ Na de analysefase ben ik gaan ontwerpen. Ik begon met schetsen met pen en papier
 ![afbeelding](https://user-images.githubusercontent.com/26089533/174780177-7bf5019b-648a-4b8a-b803-62862015b93e.png)
 
 
-# 🔎 Bouwen
+# 🔨 Bouwen
+
+Ik begon eerst met het opzetten van een basis node applicatie. Ik heb met Node Package Manager (npm) alle dependencies geinstalleerd die ik nodig zou hebben zoals `Express`, `EJS`, `node-fetch` en `Nodemon`. Met express heb ik een server opgezet en gestopt de in variabele `app`.
