@@ -1,5 +1,5 @@
 - [🔎 Analyseren](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%94%8E-Analyseren)
 - [🎨 Ontwerpen](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%8E%A8-Ontwerpen)
 - [🔨 Bouwen](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%94%A8-Bouwen)
-- [♨️ Testen]()
 - [🗿 Integreren]()
+- [♨️ Testen]()
