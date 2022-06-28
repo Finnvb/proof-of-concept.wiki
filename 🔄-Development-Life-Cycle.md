@@ -29,3 +29,4 @@ Na de analysefase ben ik gaan ontwerpen. Ik begon met schetsen met pen en papier
 ![afbeelding](https://user-images.githubusercontent.com/26089533/174780177-7bf5019b-648a-4b8a-b803-62862015b93e.png)
 
 
+# 🔎 Bouwen
