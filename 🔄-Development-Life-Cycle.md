@@ -31,4 +31,4 @@ Na de analysefase ben ik gaan ontwerpen. Ik begon met schetsen met pen en papier
 
 # 🔨 Bouwen
 
-Ik begon eerst met het opzetten van een basis node applicatie. Ik heb met Node Package Manager (npm) alle dependencies geinstalleerd die ik nodig zou hebben zoals `Express`, `EJS`, `node-fetch` en `Nodemon`. Met express heb ik een server opgezet en gestopt de in variabele `app`.
+Ik begon eerst met het opzetten van een basis node applicatie. Ik heb met Node Package Manager (npm) alle dependencies geinstalleerd die ik nodig zou hebben voor dit project zoals `Express`, `EJS`, `node-fetch` en `Nodemon`. Met express heb ik een server opgezet en gestopt in de variabele `app`.
