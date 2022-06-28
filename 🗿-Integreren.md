@@ -1,1 +1,1 @@
-Voor het online zetten van mijn applicatie heb ik gebruik gemaakt van `Heroku`. Dit heb ik in de terminal van VS Code gedaan met Heroku `CLI`. Zodra ik een nieuwe feature van een webpagina af had zonder bugs pushte ik het naar Heroku met `git push heroku main`.
+Voor het online zetten van mijn applicatie heb ik gebruik gemaakt van `Heroku`. Dit heb ik in de terminal van VS Code gedaan met de Heroku `CLI`. Zodra ik een nieuwe feature van een webpagina af had zonder bugs pushte ik het naar Heroku met `git push heroku main`.
