@@ -1,1 +1,1 @@
-b
+Deze sprint ben ik continu bezig geweest met het testen van de applicatie. Bij het posten, lezen, updaten en verwijderen van data van de `api` van score kijk ik of alle request methods succesvol uitgevoerd worden. In het begin heb ik de `api` getest om te zien of er geen server errors zijn door middel van het programma `Insomnia`.
