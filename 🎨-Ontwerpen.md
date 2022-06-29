@@ -29,7 +29,7 @@ Voor mijn tweede iteratie heb ik meer gewerkt aan het design van de applicatie. 
 
 ![Capture11](https://user-images.githubusercontent.com/26089533/176528417-006d00a6-ac9f-4f53-9816-62d41d9640da.PNG)
 
-![Capture22](https://user-images.githubusercontent.com/26089533/176528457-b0a5b85d-38a3-4967-b328-59a27e47869f.PNG)
+![Capture22](https://user-images.githubusercontent.com/26089533/176534768-d7f02ceb-aaf5-492b-9b9b-9a8a91bbdbb2.PNG)
 
-![Capture33](https://user-images.githubusercontent.com/26089533/176528484-cf231022-983b-4777-a119-94d1718a0cdd.PNG)
+![Capture33](https://user-images.githubusercontent.com/26089533/176534778-39b9a8b6-2029-4eed-9eac-8e4f33b9d56c.PNG)
 
