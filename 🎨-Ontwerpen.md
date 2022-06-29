@@ -19,7 +19,8 @@ Bij mijn eerste iteratie heb ik vooral gefocust op de code zodat de applicatie w
 
 
 <img heigth="300" alt="indexPage" src="https://user-images.githubusercontent.com/26089533/176522272-516c2756-50bb-44ba-b2cb-68bd0b719b91.PNG"/>
-![Capture](https://user-images.githubusercontent.com/26089533/176522272-516c2756-50bb-44ba-b2cb-68bd0b719b91.PNG)
+
+
 
 ![Capture2](https://user-images.githubusercontent.com/26089533/176522426-e2b5bf72-f432-4e5d-bbab-bda88e56362e.PNG)
 
