@@ -17,7 +17,7 @@ Na de analysefase ben ik gaan ontwerpen. Ik begon met schetsen met pen en papier
 
 Bij mijn eerste iteratie heb ik vooral gefocust op de code zodat de applicatie werkt zoals het zou moeten werken (wedstrijd kunnen aanmaken, verwijderen, aanpassen etc.) en minder op het design van de applicatie. Hieronder staan een aantal van de schermen van iteratie 1.
 
-<img heigth="100px" src="https://user-images.githubusercontent.com/26089533/176522272-516c2756-50bb-44ba-b2cb-68bd0b719b91.PNG"></img>
+<img heigth="100px" src="https://user-images.githubusercontent.com/26089533/176522272-516c2756-50bb-44ba-b2cb-68bd0b719b91.PNG">
 ![Capture](https://user-images.githubusercontent.com/26089533/176522272-516c2756-50bb-44ba-b2cb-68bd0b719b91.PNG)
 
 ![Capture2](https://user-images.githubusercontent.com/26089533/176522426-e2b5bf72-f432-4e5d-bbab-bda88e56362e.PNG)
