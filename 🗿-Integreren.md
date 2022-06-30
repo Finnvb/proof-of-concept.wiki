@@ -1,1 +1,3 @@
-Voor het online zetten van mijn applicatie heb ik gebruik gemaakt van `Heroku`. Dit heb ik in de terminal van VS Code gedaan met de Heroku `CLI`. Zodra ik een nieuwe feature van een webpagina af had zonder bugs pushte ik het naar Heroku met `git push heroku main`.
+Voor het online zetten van mijn applicatie heb ik gebruik gemaakt van `Heroku`. Dit heb ik in de terminal van VS Code gedaan met de Heroku `CLI`. Zodra ik een nieuwe feature van een webpagina af had zonder bugs pushte ik het naar Heroku met `git push heroku main`. 
+
+Voor mijn tweede iteratie had ik een nieuw logo gemaakt. Nadat ik deze versie had gepusht naar Heroku werd het nieuwe logo niet weergegeven. Om dit probleem proberen op te lossen heb ik [vecta.io](https://vecta.io/nano) gebruikt voor de compressie van de SVG. Maar dit bleek ook niet te werken. Dus heb ik een kleiner nieuwe logo gemaakt van alleen een frisbee met Score.  
